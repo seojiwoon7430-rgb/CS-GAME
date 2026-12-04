@@ -1,0 +1,6 @@
+{
+  "name": "심야 24시 카운터",
+  "description": "심야 편의점 POS와 실물 신분증을 대조해 미성년자·위조 신분증 진상 손님을 판별하고 시급을 올리는 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
